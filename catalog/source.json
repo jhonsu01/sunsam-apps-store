@@ -188,7 +188,7 @@
       "category": "productividad",
       "license": "MIT",
       "repo": "https://github.com/jhonsu01/CompartirArchivosRED",
-      "updated": "2026-07-03",
+      "updated": "2026-12-08",
       "description": "Transfiere archivos en tu red local entre teléfonos Android, PC con Windows y equipos Linux. Los dispositivos se descubren solos, se emparejan con un PIN de 6 dígitos y los archivos viajan directamente por tu WiFi: sin nube y sin cables.",
       "features": [
         "Descubrimiento automático en la misma red",
@@ -198,21 +198,21 @@
         "Android, Windows (MSI) y Linux (.deb)"
       ],
       "android": {
-        "file": "CompartirArchivosRED-0.7.0.apk",
-        "url": "https://github.com/jhonsu01/CompartirArchivosRED/releases/download/v0.7.0/CompartirArchivosRED-0.7.0.apk",
+        "file": "CompartirArchivosRED-0.8.1.apk",
+        "url": "https://github.com/jhonsu01/CompartirArchivosRED/releases/download/v0.8.1/CompartirArchivosRED-0.8.1.apk",
         "minAndroid": "7.0"
       },
       "windows": {
         "label": "Instalador MSI",
-        "version": "0.7.0",
-        "size": 59794296,
-        "url": "https://github.com/jhonsu01/CompartirArchivosRED/releases/download/v0.7.0/CompartirArchivosRED-0.7.0.msi"
+        "version": "0.8.1",
+        "size": 59863924,
+        "url": "https://github.com/jhonsu01/CompartirArchivosRED/releases/download/v0.8.1/CompartirArchivosRED-0.8.1.msi"
       },
       "linux": {
         "label": "Paquete .deb (amd64)",
-        "version": "0.7.0",
-        "size": 32261610,
-        "url": "https://github.com/jhonsu01/CompartirArchivosRED/releases/download/v0.7.0/CompartirArchivosRED-0.7.0-amd64.deb"
+        "version": "0.8.1",
+        "size": 32186456,
+        "url": "https://github.com/jhonsu01/CompartirArchivosRED/releases/download/v0.8.1/CompartirArchivosRED-0.8.1-amd64.deb"
       },
       "screenshots": [
         "s1.webp",
@@ -227,7 +227,7 @@
       "category": "productividad",
       "license": "MIT",
       "repo": "https://github.com/jhonsu01/OpenWirelessDisplay",
-      "updated": "2026-06-28",
+      "updated": "2026-12-08",
       "description": "Alternativa de código abierto a Spacedesk: convierte uno o varios dispositivos Android en monitores secundarios inalámbricos de un PC con Windows, en espejo o extendido, dentro de la misma red WiFi.\n\nInstala el servidor en Windows (MSI) y la app en el teléfono; se encuentran solos y se vinculan con un PIN.",
       "features": [
         "Modo extendido: el teléfono funciona como un monitor nuevo",
@@ -237,15 +237,15 @@
         "Baja latencia y cursor visible en monitores virtuales"
       ],
       "android": {
-        "file": "OpenWirelessDisplay-0.2.1.apk",
-        "url": "https://github.com/jhonsu01/OpenWirelessDisplay/releases/download/v0.2.1/OpenWirelessDisplay-0.2.1.apk",
+        "file": "OpenWirelessDisplay-0.3.0.apk",
+        "url": "https://github.com/jhonsu01/OpenWirelessDisplay/releases/download/v0.3.0/OpenWirelessDisplay-0.3.0.apk",
         "minAndroid": "7.0"
       },
       "windows": {
         "label": "Servidor para Windows (MSI)",
-        "version": "0.2.1",
-        "size": 59231680,
-        "url": "https://github.com/jhonsu01/OpenWirelessDisplay/releases/download/v0.2.1/OpenWirelessDisplay-Server-0.2.1.msi"
+        "version": "0.3.0",
+        "size": 59428274,
+        "url": "https://github.com/jhonsu01/OpenWirelessDisplay/releases/download/v0.3.0/OpenWirelessDisplay-Server-0.3.0.msi"
       },
       "notes": "Necesita el servidor de Windows instalado en el PC.",
       "screenshots": [

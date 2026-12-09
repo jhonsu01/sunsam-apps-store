@@ -53,13 +53,30 @@ def apk_info(path):
     }
 
 
-def resolve_apk(entry, apks, base):
+def load_prev():
+    if not OUT.exists():
+        return {}
+    prev = {}
+    for a in json.loads(OUT.read_text(encoding='utf-8')).get('apps', []):
+        for e in [a.get('android', {}), *a.get('extraApks', [])]:
+            if e.get('file') and e.get('sha256'):
+                prev[(e['file'], e.get('url'))] = e
+    return prev
+
+
+def resolve_apk(entry, apks, base, prev):
+    url = entry.get('url') or f"{base}/{entry['tag']}/{entry['file']}"
     path = apks / entry['file']
-    if not path.exists():
-        sys.exit(f'Falta el APK local {path}')
     out = {k: v for k, v in entry.items() if k not in ('tag',)}
-    out.update(apk_info(path))
-    out['url'] = entry.get('url') or f"{base}/{entry['tag']}/{entry['file']}"
+    if path.exists():
+        out.update(apk_info(path))
+    elif (entry['file'], url) in prev:
+        cached = prev[(entry['file'], url)]
+        for k in ('package', 'versionCode', 'versionName', 'minSdk', 'size', 'sha256', 'certSha256'):
+            out[k] = cached.get(k)
+    else:
+        sys.exit(f'Falta el APK local {path}')
+    out['url'] = url
     return out
 
 
@@ -81,6 +98,7 @@ def main():
 
     src = json.loads(SRC.read_text(encoding='utf-8'))
     base = src['store']['binaries']
+    prev = load_prev()
     apps = []
     for app in src['apps']:
         a = dict(app)
@@ -88,9 +106,9 @@ def main():
         a['playOnly'] = 'file' not in app['android']
         if a['playOnly'] and not app.get('playUrl'):
             sys.exit(f"{app['id']}: sin APK hace falta playUrl")
-        a['android'] = dict(app['android'], versionName='') if a['playOnly'] else resolve_apk(app['android'], args.apks, base)
+        a['android'] = dict(app['android'], versionName='') if a['playOnly'] else resolve_apk(app['android'], args.apks, base, prev)
         if 'extraApks' in app:
-            a['extraApks'] = [resolve_apk(e, args.apks, base) for e in app['extraApks']]
+            a['extraApks'] = [resolve_apk(e, args.apks, base, prev) for e in app['extraApks']]
         for key in ('windows', 'linux'):
             if key in app:
                 a[key] = resolve_file(app[key], args.win, base)

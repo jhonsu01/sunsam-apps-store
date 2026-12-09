@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-11-21",
+  "generated": "2026-12-08",
   "store": {
     "name": "Sunsam Apps Store",
     "author": "Jhon Supelano (jhonsu01)",
@@ -228,7 +228,7 @@
       "category": "productividad",
       "license": "MIT",
       "repo": "https://github.com/jhonsu01/CompartirArchivosRED",
-      "updated": "2026-07-03",
+      "updated": "2026-12-08",
       "description": "Transfiere archivos en tu red local entre teléfonos Android, PC con Windows y equipos Linux. Los dispositivos se descubren solos, se emparejan con un PIN de 6 dígitos y los archivos viajan directamente por tu WiFi: sin nube y sin cables.",
       "features": [
         "Descubrimiento automático en la misma red",
@@ -238,28 +238,28 @@
         "Android, Windows (MSI) y Linux (.deb)"
       ],
       "android": {
-        "file": "CompartirArchivosRED-0.7.0.apk",
-        "url": "https://github.com/jhonsu01/CompartirArchivosRED/releases/download/v0.7.0/CompartirArchivosRED-0.7.0.apk",
+        "file": "CompartirArchivosRED-0.8.1.apk",
+        "url": "https://github.com/jhonsu01/CompartirArchivosRED/releases/download/v0.8.1/CompartirArchivosRED-0.8.1.apk",
         "minAndroid": "7.0",
         "package": "com.compartirarchivosred.app",
-        "versionCode": 7,
-        "versionName": "0.7.0",
+        "versionCode": 9,
+        "versionName": "0.8.1",
         "minSdk": 24,
-        "size": 16484677,
-        "sha256": "f4867d261ba720d989d76fb8ace39107b58f7f157a94d8d7cfd221c06eb24160",
-        "certSha256": "cfeadc38fbf7d61e0fee5657ee3a02d62f30cde09b0d9e9659188d5c371eca0c"
+        "size": 16517507,
+        "sha256": "59481c267a13cefa1bbe348964a633ac09e2d1cde479efd6dd22c552c6a3af2b",
+        "certSha256": "fe249256aef1647375f5e9d8fc7c83fcf04776e00912f8b1ef9f8b47574acba6"
       },
       "windows": {
         "label": "Instalador MSI",
-        "version": "0.7.0",
-        "size": 59794296,
-        "url": "https://github.com/jhonsu01/CompartirArchivosRED/releases/download/v0.7.0/CompartirArchivosRED-0.7.0.msi"
+        "version": "0.8.1",
+        "size": 59863924,
+        "url": "https://github.com/jhonsu01/CompartirArchivosRED/releases/download/v0.8.1/CompartirArchivosRED-0.8.1.msi"
       },
       "linux": {
         "label": "Paquete .deb (amd64)",
-        "version": "0.7.0",
-        "size": 32261610,
-        "url": "https://github.com/jhonsu01/CompartirArchivosRED/releases/download/v0.7.0/CompartirArchivosRED-0.7.0-amd64.deb"
+        "version": "0.8.1",
+        "size": 32186456,
+        "url": "https://github.com/jhonsu01/CompartirArchivosRED/releases/download/v0.8.1/CompartirArchivosRED-0.8.1-amd64.deb"
       },
       "screenshots": [
         "s1.webp",
@@ -276,7 +276,7 @@
       "category": "productividad",
       "license": "MIT",
       "repo": "https://github.com/jhonsu01/OpenWirelessDisplay",
-      "updated": "2026-06-28",
+      "updated": "2026-12-08",
       "description": "Alternativa de código abierto a Spacedesk: convierte uno o varios dispositivos Android en monitores secundarios inalámbricos de un PC con Windows, en espejo o extendido, dentro de la misma red WiFi.\n\nInstala el servidor en Windows (MSI) y la app en el teléfono; se encuentran solos y se vinculan con un PIN.",
       "features": [
         "Modo extendido: el teléfono funciona como un monitor nuevo",
@@ -286,22 +286,22 @@
         "Baja latencia y cursor visible en monitores virtuales"
       ],
       "android": {
-        "file": "OpenWirelessDisplay-0.2.1.apk",
-        "url": "https://github.com/jhonsu01/OpenWirelessDisplay/releases/download/v0.2.1/OpenWirelessDisplay-0.2.1.apk",
+        "file": "OpenWirelessDisplay-0.3.0.apk",
+        "url": "https://github.com/jhonsu01/OpenWirelessDisplay/releases/download/v0.3.0/OpenWirelessDisplay-0.3.0.apk",
         "minAndroid": "7.0",
         "package": "com.openwdisplay.client",
-        "versionCode": 10,
-        "versionName": "0.2.1",
+        "versionCode": 11,
+        "versionName": "0.3.0",
         "minSdk": 24,
-        "size": 5876500,
-        "sha256": "16c46805a9d789107f8b35b704f652b8a08c334f8d9a971d3ac07f4d6162c931",
-        "certSha256": "92acace1ecbb2112e3b55bbef4d6b24dcd36b535946f9be857c32bcb1cf30855"
+        "size": 5897372,
+        "sha256": "fd90ee6a44e002b9287018fa6716032dd8e1e443e7b84d75100a25ebc0d26dc9",
+        "certSha256": "c3057a39046ebab82230d82b14c41f0679d6a253a87b35f1b588b9d4144779ce"
       },
       "windows": {
         "label": "Servidor para Windows (MSI)",
-        "version": "0.2.1",
-        "size": 59231680,
-        "url": "https://github.com/jhonsu01/OpenWirelessDisplay/releases/download/v0.2.1/OpenWirelessDisplay-Server-0.2.1.msi"
+        "version": "0.3.0",
+        "size": 59428274,
+        "url": "https://github.com/jhonsu01/OpenWirelessDisplay/releases/download/v0.3.0/OpenWirelessDisplay-Server-0.3.0.msi"
       },
       "notes": "Necesita el servidor de Windows instalado en el PC.",
       "screenshots": [

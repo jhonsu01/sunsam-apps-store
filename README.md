@@ -46,7 +46,7 @@ Certificado de la app de la tienda (SHA-256):
 ## Catálogo
 
 <!-- catalogo:inicio -->
-_Generado desde `docs/apps.json` el 2026-11-21 con `tools/readme_catalog.py`._
+_Generado desde `docs/apps.json` el 2026-12-08 con `tools/readme_catalog.py`._
 
 | App | Versión | Plataformas | Descarga | Tiendas y código |
 | --- | --- | --- | --- | --- |
@@ -55,8 +55,8 @@ _Generado desde `docs/apps.json` el 2026-11-21 con `tools/readme_catalog.py`._
 | [IDPersonalSecure](https://jhonsu01.github.io/sunsam-apps-store/#/app/idpersonalsecure) | 0.5.0 | Android · Windows | Directa (APK · Windows) | [código abierto](https://github.com/jhonsu01/IDPersonalSecure) |
 | [Docu Scaner 150%](https://jhonsu01.github.io/sunsam-apps-store/#/app/docuscaner) | — | Android | Solo tiendas: [Google Play](https://play.google.com/store/apps/details?id=com.jhonsu01.docuscaner) | código privado |
 | [PrintOrganize](https://jhonsu01.github.io/sunsam-apps-store/#/app/printorganize) | — | Android · Windows | Solo tiendas: [Google Play](https://play.google.com/store/apps/details?id=com.jhonsu01.printorganize) · [Microsoft Store](https://apps.microsoft.com/detail/9p11kr2pgx26) | código privado |
-| [Compartir Archivos RED](https://jhonsu01.github.io/sunsam-apps-store/#/app/compartirarchivosred) | 0.7.0 | Android · Windows · Linux | Directa (APK · Windows · Linux) | [código abierto](https://github.com/jhonsu01/CompartirArchivosRED) |
-| [OpenWirelessDisplay](https://jhonsu01.github.io/sunsam-apps-store/#/app/openwirelessdisplay) | 0.2.1 | Android · Windows | Directa (APK · Windows) | [código abierto](https://github.com/jhonsu01/OpenWirelessDisplay) |
+| [Compartir Archivos RED](https://jhonsu01.github.io/sunsam-apps-store/#/app/compartirarchivosred) | 0.8.1 | Android · Windows · Linux | Directa (APK · Windows · Linux) | [código abierto](https://github.com/jhonsu01/CompartirArchivosRED) |
+| [OpenWirelessDisplay](https://jhonsu01.github.io/sunsam-apps-store/#/app/openwirelessdisplay) | 0.3.0 | Android · Windows | Directa (APK · Windows) | [código abierto](https://github.com/jhonsu01/OpenWirelessDisplay) |
 | [PayBio](https://jhonsu01.github.io/sunsam-apps-store/#/app/paybio) | 1.7.1 | Android | Directa (APK) | [código abierto](https://github.com/jhonsu01/PayBioApp) |
 | [Turnos Dispensario](https://jhonsu01.github.io/sunsam-apps-store/#/app/turnosdispensario) | 0.7.1 | Android · Windows | Directa (APK · Windows) | [código abierto](https://github.com/jhonsu01/TurnosDespachoDispensario) |
 | [Reciclaje Turnero](https://jhonsu01.github.io/sunsam-apps-store/#/app/reciclaje) | 0.8.1 | Android · Windows | Directa (APK · Windows) | [código abierto](https://github.com/jhonsu01/ReciclajeApp) |
